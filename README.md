@@ -16,7 +16,7 @@ Read [How I built this site](./src/data/articles/how-i-built-this-site.md) for t
 - TypeScript for configuration and application code
 - Astro Assets and Sharp for image processing
 
-The project uses Astro's static output, so the generated site can be hosted on a static platform such as Cloudflare Pages.
+The project uses Astro's static output, so the generated site can be hosted on any static platform. It is published on Cloudflare Workers (see Deployment).
 
 ## Getting started
 
@@ -100,15 +100,17 @@ The original AstroWind blog posts and the first garden examples are preserved un
 
 ## Deployment
 
-The site is intended for deployment to Cloudflare Pages as a static Astro site.
+The site is live on Cloudflare Workers as static assets. It is the only host in use. `netlify.toml`, `vercel.json`, `Dockerfile` and `nginx/` came with the AstroWind template and are not used for publishing.
 
-The expected build settings are:
+`wrangler.jsonc` points Cloudflare at `dist/`. To publish, run these two commands in order:
 
-- Build command: `npm run build`
-- Output directory: `dist`
+```shell
+npm run build
+npx wrangler deploy
+```
+
 - Node.js version: `22.22.3` or newer
-
-Cloudflare configuration may be refined as deployment moves from local development to production.
+- GitHub Actions runs `npm run check` and `npm run build` on every push to `main`. It does not deploy, so a push alone does not publish the site.
 
 ## Acknowledgement
 
