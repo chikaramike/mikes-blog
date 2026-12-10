@@ -4,6 +4,7 @@ publishDate: 2026-12-10T15:00:00Z
 excerpt: 'How a feature request turned into a beta plugin in one day, with a builder agent, two independent reviewers and a release hold, and what it takes to reach the plugin catalog.'
 image: '~/assets/images/session-status-sidebar/window.png'
 imageAlt: 'Mock-up with sample data showing Hermes Desktop with the Chat status panel docked on the right'
+ogImage: '~/assets/images/session-status-sidebar/og-panel.png'
 tags:
   - hermes
   - ai

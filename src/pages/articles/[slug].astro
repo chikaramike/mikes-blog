@@ -10,7 +10,16 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const metadata = { title: entry.data.title, description: entry.data.excerpt };
+const metadata = {
+  title: entry.data.title,
+  description: entry.data.excerpt,
+  openGraph: {
+    type: 'article',
+    // A per-article social card. Without one the site-wide image is the homepage
+    // screenshot, which says nothing about the post.
+    ...(entry.data.ogImage ? { images: [{ url: entry.data.ogImage, alt: entry.data.title }] } : {}),
+  },
+};
 const sources = entry.data.sources.map((source) => ({
   label: source.replace(/^\.\.\//, ''),
   href: source.startsWith('../') ? `/${source.slice(3)}` : source,

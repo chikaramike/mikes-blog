@@ -99,6 +99,7 @@ const articleCollection = defineCollection({
     excerpt: z.string().optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
+    ogImage: z.string().optional(),
     sources: z.array(z.string()),
   }),
 });
