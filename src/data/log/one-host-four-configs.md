@@ -34,4 +34,4 @@ The build comes first because Wrangler uploads whatever is in `dist` at that mom
 
 I recommend writing one line in the README that names the host and the deploy command. That is cheaper than deleting the other configs, and it fixes the actual problem, which is a reader guessing. Removing `netlify.toml`, `vercel.json` and `nginx` is a separate cleanup. I would do it only after confirming nothing else reads them, such as a local Docker build.
 
-Next step is the README line.
+The README line is now in place, under Deployment. Removing the unused configs is still open.
