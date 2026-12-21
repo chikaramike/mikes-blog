@@ -4,6 +4,9 @@ title: Clear the mikes-blog proofreading follow-ups
 status: To Do
 assignee: []
 created_date: '2026-12-16T13:17:04Z'
+updated_date: '2026-12-21T21:58:58Z'
+field_updated_at:
+  content: '2026-12-21T21:58:58.419Z'
 labels:
   - ../shakti-workspace/writing
   - ../shakti-workspace/blog
@@ -28,3 +31,9 @@ Open items from the blog session of 2026-12-07 to 2026-12-09. The proofreading c
 - [ ] #2 Whether the Cloudflare credentials work is recorded, from a non-deploying check
 - [ ] #3 A deploy happens only after Mike approves it, and the checklist note records the date
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Session audit 2026-12-21 (Mon): the stale line is still present (one-host-four-configs.md line 37). The deploy is still on hold at Mike's request of 2026-12-09, so everything committed since then waits on one approved deploy. Also left from the 2026-12-09 session: Mike asked for the next batch to be drafted, and only one-writer-at-a-time (57ebd3e) was. The terminal setup log and the remote-shell article are not started. Each needs its sources scrubbed for private detail before drafting.
+<!-- SECTION:NOTES:END -->
