@@ -5,3 +5,5 @@ node_modules
 
 # Synced from the canonical writing guide in shakti-workspace.
 /voice.md
+# Backlog board (WSMB task specs), not site content.
+/backlog
