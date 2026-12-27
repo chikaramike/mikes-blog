@@ -1,12 +1,10 @@
 ---
 id: WSMB-0003
 title: Clear the mikes-blog proofreading follow-ups
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-16T13:17:04Z'
-updated_date: '2026-12-21T23:47:43Z'
-field_updated_at:
-  content: '2026-12-21T23:47:43.193Z'
+updated_date: '2026-12-27T06:01:00Z'
 labels:
   - ../shakti-workspace/writing
   - ../shakti-workspace/blog
@@ -15,6 +13,8 @@ references:
   - ../shakti-workspace/_AREAS/writing/blog-proofreading-2026-12-09.md
 priority: medium
 ordinal: 3000
+field_updated_at:
+  content: '2026-12-21T23:47:43.193Z'
 workflow_history:
   - at: '2026-12-21T23:37:18Z'
     checked: {ac: [1]}
@@ -50,3 +50,9 @@ Session audit 2026-12-21 (Mon): the stale line is still present (one-host-four-c
 
 2026-12-22 (Tue), deployed by Shakti with Mike's approval. Wrangler version ed8c6381, from repo HEAD 635dc83, which is on origin. Live check by Shakti: https://mikes.blog/log/one-host-four-configs/ returns 200, shows the new closing line, and the old line is gone. AC #3 ticked on this record. The proofreading checklist note in shakti-workspace (_AREAS/writing/blog-proofreading-2026-12-09.md) does not carry the deploy date yet.
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-27 (Sun), approved by Mike. All 3 criteria met, and the proofreading note now carries the 2026-12-22 deploy date. The two unwritten articles moved to their own task.
+<!-- SECTION:FINAL_SUMMARY:END -->
