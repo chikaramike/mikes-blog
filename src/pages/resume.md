@@ -13,7 +13,7 @@ Operator with 16 years running a business in Tokyo and 13 years leading internat
 
 ## Experience
 
-### Founder and President, Chikara Fitness K.K., Tokyo | 2010 to present
+### Founder and CEO (Representative Director), Chikara Fitness K.K., Tokyo | 2010 to present
 
 - Opened in 2010 as the 5th CrossFit affiliate in Asia, without speaking Japanese, after most local lawyers said it would be difficult.
 - Built lead-to-sale pipelines on Zen Planner, Mindbody, Mailchimp, Infusionsoft/Keap, and now Momence. Grew a list of 10,000+ contacts and 900+ members since 2010.
@@ -32,12 +32,17 @@ Operator with 16 years running a business in Tokyo and 13 years leading internat
 
 ### Admiral's Aide, Submarine Group 7, U.S. Navy | 2006 to 2010
 
-- Planned weekly international travel between Washington DC, Hawaii, and Bahrain, and regional trips to Singapore, Malaysia, Korea, and across Japan.
+- Planned and ran 32 itineraries to 11 countries on a USD 120,000 budget, including meetings with ambassadors and Navy leaders.
 - Ran protocol, schedules, ceremonies, and official events for a Submarine Group Commander, and wrote the reports and briefings behind them.
 
-### Submarine Officer, U.S. Navy (Lieutenant, O3) | 2003 to 2006
+### Submarine Warfare Officer, U.S. Navy (Lieutenant, O3) | 2002 to 2010
 
 - Nuclear-trained officer qualified as Officer of the Deck and Diving Officer. Battle Watch Captain. Navy scuba diver (honor graduate).
+
+### Division Manager, US Submarine, U.S. Navy | 2004 to 2006
+
+- Supervised a team of 18 running nuclear, chemical, mechanical, and electrical systems, and kept up their training.
+- Started a fitness program that cut physical health assessment failures by 80%.
 
 ## AI Systems
 
@@ -59,7 +64,7 @@ Operator with 16 years running a business in Tokyo and 13 years leading internat
 
 - MBA, Information Technology Management, Western Governors University. Graduating December 2026.
 - B.S. Systems Engineering, U.S. Naval Academy, 2002. Division I varsity lacrosse.
-- Naval Nuclear Power School, 2004. Graduate courses in project management and operations research (Old Dominion University).
+- Certificate of Completion, Naval Nuclear Power School (Nuclear Engineering), Naval Postgraduate School, 2004.
 
 ## Skills and Tools
 
