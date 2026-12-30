@@ -10,6 +10,7 @@ labels:
   - ../shakti-workspace/blog
   - ../shakti-workspace/seo
   - ../shakti-workspace/publishing
+  - ctx-desktop
 dependencies: []
 references:
   - https://search.google.com/search-console (property sc-domain:mikes.blog)

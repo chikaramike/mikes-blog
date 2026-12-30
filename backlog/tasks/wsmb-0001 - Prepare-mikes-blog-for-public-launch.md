@@ -8,6 +8,7 @@ labels:
   - blog
   - digital-garden
   - publishing
+  - ctx-agent
 dependencies: []
 ordinal: 1000
 ---
