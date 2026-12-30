@@ -1,0 +1,59 @@
+---
+/**
+ * Embeds an X post. The slot holds a readable fallback, which stays visible if
+ * X is blocked. X's script loads only when the embed is close to the viewport.
+ */
+export interface Props {
+  url: string;
+  author: string;
+  date: string;
+}
+
+const { url, author, date } = Astro.props;
+// X's script only recognizes twitter.com or x.com status links inside the quote.
+---
+
+<div class="x-post my-8" data-x-post>
+  <blockquote class="twitter-tweet" data-dnt="true" data-align="center">
+    <slot />
+    <p>{author}, <a href={url}>{date}</a></p>
+  </blockquote>
+</div>
+
+<script>
+  type Widgets = { widgets?: { load: (element?: HTMLElement) => void } };
+  const SCRIPT_ID = 'x-widgets';
+
+  const render = (element: HTMLElement) => {
+    const theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+    element.querySelector('blockquote')?.setAttribute('data-theme', theme);
+
+    const twttr = (window as unknown as { twttr?: Widgets }).twttr;
+    if (twttr?.widgets) {
+      twttr.widgets.load(element);
+      return;
+    }
+    // The script renders every embed on the page once it arrives.
+    if (document.getElementById(SCRIPT_ID)) return;
+    const script = document.createElement('script');
+    script.id = SCRIPT_ID;
+    script.async = true;
+    script.src = 'https://platform.twitter.com/widgets.js';
+    document.head.append(script);
+  };
+
+  // Fires on first load and after each client-side navigation.
+  document.addEventListener('astro:page-load', () => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          observer.unobserve(entry.target);
+          render(entry.target as HTMLElement);
+        }
+      },
+      { rootMargin: '400px' }
+    );
+    document.querySelectorAll<HTMLElement>('[data-x-post]').forEach((element) => observer.observe(element));
+  });
+</script>
