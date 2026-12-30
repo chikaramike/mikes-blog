@@ -3,7 +3,10 @@ id: WSMB-0001
 title: Prepare mikes.blog for public launch
 status: Backlog
 assignee: []
-created_date: '2026-11-13 12:34'
+created_date: '2026-11-13T12:34:00Z'
+updated_date: '2026-12-30T15:57:19Z'
+field_updated_at:
+  content: '2026-12-30T15:57:19.765Z'
 labels:
   - blog
   - digital-garden
@@ -11,9 +14,13 @@ labels:
   - ctx-agent
 dependencies: []
 ordinal: 1000
+workflow_history:
+  - at: '2026-12-30T15:57:19Z'
+    checked: {ac: [1, 2, 3, 6, 7]}
 ---
 
 ## Description
+
 <!-- SECTION:DESCRIPTION:BEGIN -->
 Old id: PERS-0037 in shakti-workspace (TASK-0037 before 2026-12-21; moved 2026-12-21 (Mon) at Mike's request, META-0008 re-homing; created 2026-11-13 12:34). History before the move: `git log --follow` on `backlog/tasks/pers-0037 - Prepare-mikes-blog-for-public-launch.md` in shakti-workspace.
 
@@ -56,11 +63,28 @@ Execution lives in `/Developer/mikes-blog`. Follow that repo's `AGENTS.md` and t
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 `https://mikes-blog.chikaradev.workers.dev/layout-components/` returns 404, footer HTML has no Layout components link, and the sitemap no longer lists that URL
-- [ ] #2 `/privacy` and `/terms` either 404 with footer links gone, or they no longer contain the word placeholder or the phrase "before the site is published"
-- [ ] #3 Built `/articles/` lists title, date, and excerpt only. Full article section headings from `why-a-digital-garden.md` do not appear on the index
+- [x] #1 `https://mikes-blog.chikaradev.workers.dev/layout-components/` returns 404, footer HTML has no Layout components link, and the sitemap no longer lists that URL
+- [x] #2 `/privacy` and `/terms` either 404 with footer links gone, or they no longer contain the word placeholder or the phrase "before the site is published"
+- [x] #3 Built `/articles/` lists title, date, and excerpt only. Full article section headings from `why-a-digital-garden.md` do not appear on the index
 - [ ] #4 `/maps/people/` is unpublished or every listed person has at least one real mention. Tools index has no affiliate sentence unless an `affiliateUrl` exists
 - [ ] #5 Homepage subtitle matches live public writing, and only one start door is offered to a new reader
-- [ ] #6 `noindex, nofollow` remains on every page until Mike authorizes the domain attach and the robots flip
-- [ ] #7 After authorized domain attach and robots flip: `https://mikes.blog/` serves the worker, RSS and sitemap links use that host, and `curl -sL https://mikes.blog/ | grep -o 'content="noindex'` returns nothing on home, a note, and a log entry
+- [x] #6 `noindex, nofollow` remains on every page until Mike authorizes the domain attach and the robots flip
+- [x] #7 After authorized domain attach and robots flip: `https://mikes.blog/` serves the worker, RSS and sitemap links use that host, and `curl -sL https://mikes.blog/ | grep -o 'content="noindex'` returns nothing on home, a note, and a log entry
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+2026-12-31 (Thu): every criterion checked against the live site. Not closed, two are open.
+- #1 met: /layout-components is 404 on both hosts, with no link and no sitemap entry.
+- #2 met: /privacy and /terms are 404, with no links to them.
+- #3 met: /articles shows title, date and excerpt. None of the four section headings from why-a-digital-garden appear.
+- #4 NOT met: /maps/people is 404, but /tools still says "Some links may be affiliate links..." and no tool has an affiliateUrl. The line is in src/pages/tools/index.astro, line 23.
+- #5 open, for Mike to judge: the homepage links to one start page, but /maps also lists "Starting here", which calls itself the front door and shows four empty lists. The homepage also leads with digital transformation and operations, while the articles are mostly about building sites and tools.
+- #6 met: noindex stayed on from 2026-10-31 until the launch commit af1bee0 on 2026-11-17. No written approval from that day was found, but Mike confirmed on 2026-12-31 that he wants pages in Google.
+- #7 met: all 68 sitemap pages return 200 with no noindex, and every RSS and sitemap link uses mikes.blog.
+
+Also found: the article "Building an Astro site as a small system" shows the AstroWind template homepage as its picture, with the alt text "Placeholder image for a site-building article". That is the word Shakti saw on /articles. The picture is also on the article page.
+
+Next: remove the affiliate line and replace or remove that picture (Builder), and Mike decides on the second start page. Then one approved deploy.
+<!-- SECTION:NOTES:END -->
