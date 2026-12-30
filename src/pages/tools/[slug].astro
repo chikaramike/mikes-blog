@@ -23,7 +23,7 @@ const metadata = { title: entry.data.title, description: entry.data.description 
       class="mt-8 inline-block bg-primary px-5 py-3 font-semibold text-white hover:opacity-90"
       href={destinationUrl}
       target="_blank"
-      rel="noopener noreferrer sponsored"
+      rel={entry.data.affiliateUrl ? 'noopener noreferrer sponsored' : 'noopener noreferrer'}
     >
       {entry.data.actionLabel ?? `Visit ${entry.data.title}`}
     </a>

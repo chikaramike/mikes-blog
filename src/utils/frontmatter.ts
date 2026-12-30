@@ -6,7 +6,7 @@ import type { Link } from 'mdast';
 import type { RehypePlugin, RemarkPlugin } from '@astrojs/markdown-remark';
 
 // Garden collections that live under src/data/<name> and are routed at /<name>/<slug>.
-const GARDEN_COLLECTIONS = ['post', 'log', 'notes', 'articles', 'maps'];
+const GARDEN_COLLECTIONS = ['post', 'log', 'notes', 'articles', 'maps', 'tools'];
 const DATA_ROOT = path.resolve(process.cwd(), 'src/data');
 
 const isRelativeMarkdownLink = (url: string): boolean =>

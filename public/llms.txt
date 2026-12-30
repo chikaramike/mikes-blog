@@ -2,9 +2,9 @@
 
 > Mike's personal web log about leadership, technology, operations, and useful change. Ideas develop through linked logs, notes, articles, and maps.
 
-This site is in pre-publication review. Its current pages are marked noindex. This file is a navigation guide to content already available on the site, and does not change access permissions or authorize indexing, reuse, or model training. Drafts and unreleased writing are not listed here.
+The site is public at https://mikes.blog, and its pages can appear in search engines. This file is a navigation guide to that content. It does not change access permissions or authorize reuse or model training. Drafts and unreleased writing are not listed here.
 
-Links are relative to the serving site's root so they continue to work when the site moves to its own domain. These links currently lead to HTML pages. Separate Markdown versions are not provided.
+Links are relative to the site's root and lead to HTML pages. Separate Markdown versions are not provided.
 
 Notes may be seedlings, budding ideas, or evergreen references. Read the page's stage and dates before treating it as a settled position. Tools describe their role in this particular site, rather than universal recommendations.
 
@@ -27,4 +27,4 @@ Notes may be seedlings, budding ideas, or evergreen references. Read the page's 
 - [Articles](/articles/): Longer explanations and arguments.
 - [Maps](/maps/): Reading paths connecting related material.
 - [Tools](/tools/): Tools used in the work, with official websites and related reading.
-- [RSS feed](/rss.xml): Entries from the log, notes, articles, and maps. Absolute feed URLs currently use the configured canonical domain, which may differ from the pre-publication host.
+- [RSS feed](/rss.xml): Entries from the log, notes, articles, and maps.
