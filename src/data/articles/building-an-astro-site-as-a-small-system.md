@@ -2,8 +2,6 @@
 title: 'Building an Astro site as a small system'
 publishDate: 2026-09-21T00:00:00Z
 excerpt: 'A practical way to build a personal site around content types, clear routes, and a publishing system that stays understandable.'
-image: '~/assets/images/default.png'
-imageAlt: 'Placeholder image for a site-building article'
 tags:
   - astro
 sources:

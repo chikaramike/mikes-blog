@@ -6,7 +6,7 @@ import type { Link } from 'mdast';
 import type { RehypePlugin, RemarkPlugin } from '@astrojs/markdown-remark';
 
 // Garden collections that live under src/data/<name> and are routed at /<name>/<slug>.
-const GARDEN_COLLECTIONS = ['post', 'log', 'notes', 'articles', 'maps'];
+const GARDEN_COLLECTIONS = ['post', 'log', 'notes', 'articles', 'maps', 'tools'];
 const DATA_ROOT = path.resolve(process.cwd(), 'src/data');
 
 const isRelativeMarkdownLink = (url: string): boolean =>
@@ -14,14 +14,16 @@ const isRelativeMarkdownLink = (url: string): boolean =>
 
 /**
  * Rewrites Foam/Obsidian-style relative markdown links (e.g. `../log/entry.md`) into
- * this site's collection routes (e.g. `/log/entry`), so the same links resolve as
- * files in an editor and as pages on the built site.
+ * this site's collection routes (e.g. `/log/entry/`), so the same links resolve as
+ * files in an editor and as pages on the built site. Links already written as site
+ * routes (e.g. `/tools/astro`) get the trailing slash that Cloudflare serves.
  */
 export const gardenLinksRemarkPlugin: RemarkPlugin = () => {
   return function (tree, file) {
     if (!file.dirname) return;
 
     visit(tree, 'link', (node: Link) => {
+      if (/^\/[^/.?#][^.?#]*[^/.?#](?=#|$)/.test(node.url)) node.url = node.url.replace(/(?=#|$)/, '/');
       if (!isRelativeMarkdownLink(node.url)) return;
 
       const [rawPath, hash] = node.url.split('#');
@@ -32,7 +34,7 @@ export const gardenLinksRemarkPlugin: RemarkPlugin = () => {
       if (relativeToData.startsWith('..') || !GARDEN_COLLECTIONS.includes(collection) || rest.length === 0) return;
 
       const slug = rest.join('/').replace(/\.mdx?$/, '');
-      node.url = `/${collection}/${slug}${hash ? `#${hash}` : ''}`;
+      node.url = `/${collection}/${slug}/${hash ? `#${hash}` : ''}`;
     });
   };
 };

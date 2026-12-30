@@ -4,6 +4,13 @@ All notable changes to `mikes.blog` are recorded here.
 
 ## [Unreleased]
 
+- Changed the sitemap, canonical tags and internal links to addresses that end with a slash, which Cloudflare serves without a redirect.
+- Removed the second start page, "Starting here", from Maps. Its address redirects to `/articles/start-here/`.
+- Removed the affiliate line from `/tools/`. Tool buttons are marked `sponsored` only when there is an affiliate link.
+- Removed the template screenshot from "Building an Astro site as a small system".
+- Fixed six links in three log entries that led to missing pages.
+- Updated `llms.txt`, which still said that the site was in review and hidden from search engines.
+- Added `DECISIONS.md`.
 - Added seven draft Mikes I/O Season 1 companion articles and a linked series map.
 - Begin rebuilding the site around original digital-garden content.
 - Added a connected log, note, article, and map about building this Astro site.

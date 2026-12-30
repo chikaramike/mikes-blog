@@ -19,9 +19,6 @@ const metadata = { title: 'Tools', description: 'The tools I use and appreciate,
     <p class="mt-6 max-w-2xl text-xl leading-relaxed text-muted">
       A growing record of the software and services that support my work, with context for why each one earns a place.
     </p>
-    <p class="mt-6 max-w-2xl text-sm leading-relaxed text-muted">
-      Some links may be affiliate links. They never change what you pay, and they help support this site.
-    </p>
     <div class="mt-14 space-y-14">
       {
         Object.entries(entriesByCategory).map(([category, categoryEntries]) => (
@@ -34,14 +31,14 @@ const metadata = { title: 'Tools', description: 'The tools I use and appreciate,
                 <article class="py-6 first:pt-0 last:pb-0">
                   <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <h3 class="text-xl font-bold font-heading">
-                      <a class="hover:text-primary" href={`/tools/${entry.id}`}>
+                      <a class="hover:text-primary" href={`/tools/${entry.id}/`}>
                         {entry.data.title}
                       </a>
                     </h3>
                     {entry.data.affiliateUrl && <span class="text-sm text-muted">Affiliate link available</span>}
                   </div>
                   <p class="mt-2 max-w-2xl leading-relaxed text-muted">{entry.data.description}</p>
-                  <a class="mt-3 inline-block font-semibold text-primary hover:underline" href={`/tools/${entry.id}`}>
+                  <a class="mt-3 inline-block font-semibold text-primary hover:underline" href={`/tools/${entry.id}/`}>
                     Explore {entry.data.title} &rarr;
                   </a>
                 </article>

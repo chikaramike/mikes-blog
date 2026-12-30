@@ -30,14 +30,14 @@ const metadata = { title: 'Notes', description: 'Developing ideas and working ma
               </>
             </div>
             <h2 class="mt-2 text-2xl font-bold font-heading">
-              <a class="hover:text-primary" href={`/notes/${entry.id}`}>
+              <a class="hover:text-primary" href={`/notes/${entry.id}/`}>
                 {entry.data.title}
               </a>
             </h2>
             <div class="prose prose-lg mt-4 max-w-none dark:prose-invert">
               <Content />
             </div>
-            <a class="mt-4 inline-block font-semibold text-primary hover:underline" href={`/notes/${entry.id}`}>
+            <a class="mt-4 inline-block font-semibold text-primary hover:underline" href={`/notes/${entry.id}/`}>
               Read note &rarr;
             </a>
           </article>

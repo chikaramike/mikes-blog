@@ -2,7 +2,8 @@ site:
   name: mikes.blog
   site: 'https://mikes.blog'
   base: '/'
-  trailingSlash: false
+  # Cloudflare serves every page at /page/ and redirects /page to it.
+  trailingSlash: true
 
   googleSiteVerificationId: null
 

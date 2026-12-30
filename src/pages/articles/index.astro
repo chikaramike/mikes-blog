@@ -34,12 +34,12 @@ const metadata = { title: 'Articles', description: 'Longer arguments and explana
               {entry.data.publishDate?.toLocaleDateString('en-US', { dateStyle: 'long' })}
             </p>
             <h2 class="mt-2 text-2xl font-bold font-heading">
-              <a class="hover:text-primary" href={`/articles/${entry.id}`}>
+              <a class="hover:text-primary" href={`/articles/${entry.id}/`}>
                 {entry.data.title}
               </a>
             </h2>
             {entry.data.excerpt && <p class="mt-3 text-lg leading-relaxed text-muted">{entry.data.excerpt}</p>}
-            <a class="mt-4 inline-block font-semibold text-primary hover:underline" href={`/articles/${entry.id}`}>
+            <a class="mt-4 inline-block font-semibold text-primary hover:underline" href={`/articles/${entry.id}/`}>
               Read article &rarr;
             </a>
           </article>
