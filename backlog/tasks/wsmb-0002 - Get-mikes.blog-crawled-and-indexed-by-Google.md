@@ -4,8 +4,10 @@ title: Get mikes.blog crawled and indexed by Google
 status: To Do
 assignee:
   - ../shakti-workspace/'@shakti'
-created_date: '2026-11-26 17:12'
-updated_date: '2026-12-21 18:55'
+created_date: '2026-11-26T17:12:00Z'
+updated_date: '2026-12-30T15:57:18Z'
+field_updated_at:
+  content: '2026-12-30T15:57:18.324Z'
 labels:
   - ../shakti-workspace/blog
   - ../shakti-workspace/seo
@@ -15,14 +17,19 @@ dependencies: []
 references:
   - https://search.google.com/search-console (property sc-domain:mikes.blog)
   - /opt/data/credentials/google-readonly-adc.json
-  - /opt/data/skills/devops/google-webmaster-read-access/scripts/google_ro_reads.py
+  - >-
+    /opt/data/skills/devops/google-webmaster-read-access/scripts/google_ro_reads.py
   - /Developer/mikes-blog
   - backlog/tasks/wsmb-0001 - Prepare-mikes-blog-for-public-launch.md
 priority: high
 ordinal: 2000
+workflow_history:
+  - at: '2026-12-30T15:57:18Z'
+    checked: {ac: [5]}
 ---
 
 ## Description
+
 <!-- SECTION:DESCRIPTION:BEGIN -->
 Old id: PERS-0046 in shakti-workspace (TASK-0046 before 2026-12-21; moved 2026-12-21 (Mon) at Mike's request, META-0008 re-homing; created 2026-11-26 17:12). History before the move: `git log --follow` on `backlog/tasks/pers-0046 - Get-mikes.blog-crawled-and-indexed-by-Google.md` in shakti-workspace.
 
@@ -73,6 +80,33 @@ Considered and rejected: waiting for Google to find the site on its own, because
 - [ ] #2 Every inbound link Mike approved is live and resolves 200 under `curl -sIL` with its source listed here, or this criterion is closed with the dated decision that no links are added and the site stays unlinked from Chikara properties
 - [ ] #3 URL Inspection on `/` and `/notes/managing-github-notifications/` returns a `lastCrawlTime` and a `coverageState` other than "URL is unknown to Google"
 - [ ] #4 The `sitemap-index.xml` readback shows a non-zero indexed count for at least one URL, recorded with the date it was read
-- [ ] #5 `searchAnalytics/query` for `sc-domain:mikes.blog` returns at least one day with impressions greater than 0, with the top queries and pages pasted into this task
+- [x] #5 `searchAnalytics/query` for `sc-domain:mikes.blog` returns at least one day with impressions greater than 0, with the top queries and pages pasted into this task
 - [ ] #6 If IndexNow is approved, `https://mikes.blog/<key>.txt` serves the key with 200 and the submission response is recorded; if declined, this criterion is closed with the decision and its date
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+2026-12-31 (Thu), Mike via Shakti: his LinkedIn, X and GitHub profiles may all link to https://mikes.blog. /resume should be findable in Google, so it stays in the sitemap. This answers the first and third open questions. IndexNow (criterion 6) is still undecided.
+
+Search Console, read 2026-12-31 (Thu) with the read-only credential:
+- Homepage: "Submitted and indexed", last crawled 2026-11-29.
+- /articles, /notes, /articles/start-here, /articles/why-a-digital-garden and /notes/managing-github-notifications: "Discovered - currently not indexed", never crawled.
+- /resume and /log: "URL is unknown to Google".
+- Sitemap: last downloaded 2026-12-29, 67 URLs, 0 errors, 0 warnings. The live sitemap now has 68.
+- Search results since 2026-11-17: 1 impression, 0 clicks. It was 2026-12-09, page https://mikes.blog/, position 10, United States. Google returned no query text. This meets criterion 5.
+
+Criteria still open:
+- #1: no record that Mike pressed Request Indexing. The homepage no longer needs it. The other three URLs do.
+- #2: approved, not live yet. The public GitHub profile has no website set and its README does not mention mikes.blog. LinkedIn and X were not checked.
+- #3: met for the homepage, not for the note.
+- #4: the API still reads 0 indexed, but Google marks that field "Deprecated; do not use", so it cannot prove this either way. Suggested rewording: URL Inspection shows at least one sitemap URL as indexed, which the homepage already meets.
+
+Possible technical cause, not proven: every page except the homepage answers with a temporary redirect (307) from /page to /page/, while the sitemap and canonical tag name /page. Google is being given addresses that redirect. Builder should review the slash setting. Any fix needs a deploy, so Mike approves it first.
+
+Click list for Mike, on his computer:
+1. LinkedIn: Me, View Profile, Contact info, the pencil, Add website, https://mikes.blog, type Personal or Blog, Save.
+2. X: Profile, Edit profile, Website, https://mikes.blog, Save.
+3. GitHub: https://github.com/settings/profile, URL field, https://mikes.blog, Update profile.
+4. Search Console: open https://search.google.com/search-console, pick mikes.blog, paste each address in the top bar, press Enter, then Request indexing: https://mikes.blog/resume , https://mikes.blog/articles/why-a-digital-garden , https://mikes.blog/notes/managing-github-notifications . Note what it says for each. If it reports a quota, try the rest the next day.
+<!-- SECTION:NOTES:END -->
