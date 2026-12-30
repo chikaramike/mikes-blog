@@ -14,7 +14,7 @@ resources:
     url: https://github.com/crazyathlete220-stack/window-border
     type: documentation
   - title: One colour per app
-    url: https://mikes.blog/log/one-colour-per-app
+    url: https://mikes.blog/log/one-colour-per-app/
     type: article
 ---
 
