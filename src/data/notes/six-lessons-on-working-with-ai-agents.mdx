@@ -27,17 +27,17 @@ Both guests work at Anthropic, which sells the tools they describe. The thread h
 2. **Protect your attention.** Six agent windows means six things asking for you. Put one coordinator in between, and have it come to you only when it needs a decision.
 3. **Spend part of the budget on checking.** In Anthropic's own test, spending it all on doing the work scored 0.76. Using some of it to grade the work scored 0.92 on the same budget. That was one internal test on financial analysis.
 4. **Ask for proof.** For a bug fix, that means a test that fails on the old version and passes on the new one. Outside code, decide how you will check the result before you hand over the task.
-5. **Limit what an agent can reach.** Claude Code users approve 97% of permission prompts, so a prompt alone is weak protection.
+5. **Let an automatic reviewer check the actions.** Claude Code users approve 97% of permission prompts, and people miss most of the dangerous ones. A second model that reviews each action catches far more, and the agent can work longer without stopping to ask. The thread opens this lesson with limiting what agents can reach. That is still worth doing as a backup, and the reviewer is the main point.
 6. **Check what it remembers.** Ask for one red button and it may save "the button should always be red." Plain text memory files are easy to read and fix.
 
 ## The number to be careful with
 
 In [Anthropic's study](https://claude.com/resources/articles/auto-mode-default-in-claude-code) of 1,053 paid testers, people caught 13.6% of dangerous commands and an automatic reviewer caught 89%. The commands were planted in a test environment. A later slide in the video shows the same kind of reviewer letting through 17% of 52 real cases where an agent overstepped.
 
-I read that as a reason to use an automatic reviewer and still keep an agent away from anything I could not undo.
+I read that as a reason to hand routine approvals to an automatic reviewer and save my own attention for the few actions I could not undo.
 
 ## How the lessons connect
 
-Four of the six are about checking or limiting the work. Only the first two are about how many agents to run. My earlier note, [One writer at a time](one-writer-at-a-time.md), covers what happens when several agents share the same files.
+Four of the six are about checking. Only the first two are about how many agents to run. My earlier note, [One writer at a time](one-writer-at-a-time.md), covers what happens when several agents share the same files.
 
 The open question for me is lesson three. How much of the budget should go to checking when the task is small?
