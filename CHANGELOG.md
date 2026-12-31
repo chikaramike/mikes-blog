@@ -4,6 +4,7 @@ All notable changes to `mikes.blog` are recorded here.
 
 ## [Unreleased]
 
+- Added a map illustration to "Building an Astro site as a small system", also used as its social preview image.
 - Changed the sitemap, canonical tags and internal links to addresses that end with a slash, which Cloudflare serves without a redirect.
 - Removed the second start page, "Starting here", from Maps. Its address redirects to `/articles/start-here/`.
 - Removed the affiliate line from `/tools/`. Tool buttons are marked `sponsored` only when there is an affiliate link.
