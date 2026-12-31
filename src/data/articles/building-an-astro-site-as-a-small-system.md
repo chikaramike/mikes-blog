@@ -2,6 +2,9 @@
 title: 'Building an Astro site as a small system'
 publishDate: 2026-09-21T00:00:00Z
 excerpt: 'A practical way to build a personal site around content types, clear routes, and a publishing system that stays understandable.'
+image: '~/assets/images/astro-small-system-map.png'
+imageAlt: 'Minimalist blue and slate map diagram connecting four geometric shapes with curved lines and small waypoints: a circle with three dots, a layered diamond, a dark-blue nested square, and a compass ring with a red center.'
+ogImage: '~/assets/images/astro-small-system-map.png'
 tags:
   - astro
 sources:
