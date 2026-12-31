@@ -4,6 +4,7 @@ All notable changes to `mikes.blog` are recorded here.
 
 ## [Unreleased]
 
+- Published the note "Tap tasks".
 - Published the article "Don't get stuck inside the chat bubble".
 - Added a map illustration to "Building an Astro site as a small system", also used as its social preview image.
 - Changed the sitemap, canonical tags and internal links to addresses that end with a slash, which Cloudflare serves without a redirect.
