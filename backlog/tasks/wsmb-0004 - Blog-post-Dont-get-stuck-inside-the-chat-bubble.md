@@ -1,14 +1,23 @@
 ---
 id: WSMB-0004
 title: 'Blog post: Don''t get stuck inside the chat bubble'
-status: To Do
+status: Done
 assignee: []
-created_date: '2026-07-17 05:04'
+created_date: '2026-07-17T05:04:00Z'
+updated_date: '2026-12-31T05:39:07Z'
+field_updated_at:
+  status: '2026-12-31T05:39:07.681Z'
+  content: '2026-12-31T05:39:07.682Z'
 labels:
   - content
   - ctx-agent
 dependencies: []
 ordinal: 4000
+workflow_history:
+  - at: '2026-12-31T05:39:07Z'
+    from: To Do
+    status: Done
+    checked: {ac: [1, 2, 3, 4]}
 ---
 
 ## Description
@@ -23,8 +32,14 @@ Write a learn-in-public blog post contrasting working inside frontier-model chat
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Draft ~800-1200 words with the working title and a strong intro hook.
-- [ ] #2 Cover the 5-point comparison (durable files, persistence/memory, scheduled autonomy, real tools, no lock-in) plus the honest tradeoff.
-- [ ] #3 Include a concrete personal angle using my actual Hermes setup as the example.
-- [ ] #4 Save publish-ready draft to workspace, staged for the humanizer + xurl publish pipeline.
+- [x] #1 Draft ~800-1200 words with the working title and a strong intro hook.
+- [x] #2 Cover the 5-point comparison (durable files, persistence/memory, scheduled autonomy, real tools, no lock-in) plus the honest tradeoff.
+- [x] #3 Include a concrete personal angle using my actual Hermes setup as the example.
+- [x] #4 Save publish-ready draft to workspace, staged for the humanizer + xurl publish pipeline.
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+2026-12-31 (Thu): Mike approved publishing as it is. Live at https://mikes.blog/articles/dont-get-stuck-inside-the-chat-bubble/ (PR 3). An X post has not been drafted or sent.
+<!-- SECTION:NOTES:END -->
