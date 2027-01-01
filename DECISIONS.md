@@ -2,6 +2,12 @@
 
 Decisions about `mikes.blog`, newest first. Each entry gives the date, the decision and the reason. What changed on the site is in [CHANGELOG.md](CHANGELOG.md). The task files in `backlog/tasks/` hold the evidence.
 
+## 2027-01-01 (Fri) - Every new article has its own image
+
+**Decision:** Each new article gets its own image, its share card shows that image, and an X post is prepared with it for Mike to publish. Notes and logs may use the site image. (WSMB-0007)
+
+**Reason:** A link shared on X should show what the article is about. The site image is the homepage and looks the same for every link.
+
 ## 2026-12-31 (Thu) - Articles should have a picture
 
 **Decision:** Articles get a picture of their own. The template's homepage screenshot is removed from "Building an Astro site as a small system" now, and the article goes without a picture until a new one is ready. To add one, put the file in `src/assets/images/` and set `image` and `imageAlt` in the article. (WSMB-0001)

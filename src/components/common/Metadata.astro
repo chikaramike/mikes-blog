@@ -62,7 +62,7 @@ function buildOpenGraph(og: MetaDataOpenGraph): SEOProps['openGraph'] | undefine
       url: imageUrl,
       width: firstImage?.width,
       height: firstImage?.height,
-      alt: title || METADATA?.title?.default || '',
+      alt: firstImage?.alt || title || METADATA?.title?.default || '',
     },
     ...(og.type === 'article' && og.article ? { article: og.article } : {}),
   };
@@ -85,7 +85,9 @@ const mergedTwitter = merge(
         site: twitter.site,
         creator: twitter.handle,
       }
-    : {}
+    : {},
+  // X reads twitter:image first, so it must be the same picture as og:image.
+  firstImage?.url ? { image: firstImage.url, imageAlt: firstImage.alt || title || METADATA?.title?.default || '' } : {}
 );
 
 const seoProps: SEOProps = {

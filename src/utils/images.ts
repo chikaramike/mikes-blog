@@ -71,6 +71,7 @@ export const adaptOpenGraphImages = async (
 
       return {
         url: String(new URL(optimized.src, astroSite)),
+        alt: image.alt,
         width: Number(optimized.attributes.width) || OG_WIDTH,
         height: Number(optimized.attributes.height) || OG_HEIGHT,
       };
