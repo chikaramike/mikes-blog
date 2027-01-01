@@ -10,14 +10,17 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+// The picture on the share card: `ogImage` if the article has one, otherwise its main
+// `image`. Without either, the site-wide image from config.yaml is used.
+const { image, imageAlt, ogImage, title } = entry.data;
+const shareImage = ogImage || image;
+const shareImageAlt = (shareImage === image && imageAlt) || title;
 const metadata = {
   title: entry.data.title,
   description: entry.data.excerpt,
   openGraph: {
     type: 'article',
-    // A per-article social card. Without one the site-wide image is the homepage
-    // screenshot, which says nothing about the post.
-    ...(entry.data.ogImage ? { images: [{ url: entry.data.ogImage, alt: entry.data.title }] } : {}),
+    ...(shareImage ? { images: [{ url: shareImage, alt: shareImageAlt }] } : {}),
   },
 };
 const sources = entry.data.sources.map((source) => ({
@@ -51,7 +54,7 @@ const sources = entry.data.sources.map((source) => ({
         {
           sources.map((source) => (
             <li>
-              <a class="text-primary hover:underline" href={source.href}>
+              <a class="break-words text-primary hover:underline" href={source.href}>
                 {source.label}
               </a>
             </li>
