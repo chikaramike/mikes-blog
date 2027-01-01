@@ -4,7 +4,7 @@ All notable changes to `mikes.blog` are recorded here.
 
 ## [Unreleased]
 
-- Published the article "Ten task boards, one command", with sample-data screenshots.
+- Published the article "Ten task boards, one command", with sample-data screenshots in a dark Tokyo Night palette.
 - Share cards now include `twitter:image`, and an article without an `ogImage` uses its main `image`. Articles with no image, notes and logs keep the site image.
 - Published the note "Tap tasks".
 - Published the article "Don't get stuck inside the chat bubble".
